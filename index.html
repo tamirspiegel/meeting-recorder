@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="תיעוד פגישות">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADkklEQVR4nO3d7U3cQBSG0SGiD1JHUgwpLc2kj5SSH5YslOzrAP6auXPOXwQM3Mfj3WWNn16+vTZ45MvdC6Bf4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRA9372A+/3+9TN96Ov3H9etoz9P0/7zlo0m/jVnJTPG8aEs3potkekec3y6jJ2fO6K54tg/3an6mCiOo+Y6Tx+zxHHsRCfpY4o4zpjlDH3Uj+O8KZbvo3gcZ8+vdh/F42CPynFcc1gX3jwqx8FO4iAqG8eVu33VM0vZONhPHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA6isnFceT+2qvd+KxsH+4mDqHIc1+z2Vc8prXYc7FQ8jrMP68LbRisfRztzfrXLaDPE0c6ZYvky2iRxtKNnOUMZbZ442nETnaSM1trTy7fXu9fwwMN7Hx0ylZ13Vdq/hvN+tMNNtHMs9oyhzxGe5/nuBdxgmfGHtpDZsljMGMdinfdGJXM2sZo3jtXkBWzo9DHHw4EVuEPnQI9GW7dx0ANxEA0Wx9BnluEW328c3Z6Jj9Xzj9lvHMlwx99ixGWPFweX6TqOtOUOdxSmBfd8Tmmdx8G9eo+jwOYx6LbR+o9jwxB9DLHIZIA4No6wzn/1o/9Jb4A42ph9jF5GGyWONlofBcpoA8Wxras+ulrMHiPFsX3MdTKS7WUMtG20bt9gvOG/Edw1gG4X9mnjxdHet0lcOYne1nOUIeNo7z6JnD2STpZxklHjaB95kHHGbO797tcYOI7FxVcYTHVBw/BxtB3PU94zvFO/eOcqxLHo5KlsK5HFYqTXObZ1MpJOlnGIOjvH6q4tpFIWi4JxLK5MpF4Wi7JxrM6rpGoTq/pxrI6qpHwTq4ni+MsMr2LtNG8cb411ffNl6jyV5XDiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcRKXeCdbDdU2V3j9m5yASB5E4iMRBJA4icRCVeirLsewcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg+gP2ajY1f/AAxMAAAAASUVORK5CYII=">
+<title>תיעוד פגישות</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f5f7;color:#1b1f24;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:560px;margin:0 auto;padding:16px}h1{font-size:22px;margin:8px 0 16px}h2{font-size:17px;margin:0 0 8px}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0001}
+label{display:block;font-size:14px;margin:8px 0 4px}input[type=text],input[type=password],select{width:100%;padding:12px;font-size:16px;border:1px solid #ccd;border-radius:10px;background:#fff}
+button{font-size:17px;padding:13px 16px;border:0;border-radius:12px;background:#1f3a5f;color:#fff;width:100%;margin-top:8px}
+button.sec{background:#e5e8ee;color:#1b1f24}button.red{background:#c0392b}button:disabled{opacity:.45}
+.consent{display:flex;gap:10px;align-items:flex-start;background:#fff7e0;border:1px solid #f0d58a;border-radius:10px;padding:10px;font-size:15px}
+.consent input{width:24px;height:24px;margin-top:2px;flex:none}
+#timer{font-size:40px;text-align:center;font-variant-numeric:tabular-nums;direction:ltr;margin:8px 0}
+.note{font-size:13px;color:#555;line-height:1.5}.rec{color:#c0392b;font-weight:600;text-align:center}
+.m{border-top:1px solid #eee;padding:10px 0}.m:first-child{border-top:0}.m b{display:block}
+textarea{width:100%;min-height:180px;font-size:16px;padding:10px;border:1px solid #ccd;border-radius:10px}
+.row{display:flex;gap:8px}.row button{width:auto;flex:1}
+</style>
+</head>
+<body>
+<main>
+<h1>תיעוד פגישות</h1>
+
+<div class="card" id="recCard">
+  <h2>פגישה חדשה</h2>
+  <label for="client">שם הלקוח</label>
+  <input type="text" id="client" placeholder="לדוגמה: דנה כהן" autocomplete="off">
+  <div class="consent" style="margin-top:12px">
+    <input type="checkbox" id="consent">
+    <label for="consent" style="margin:0">אמרתי ללקוח שהשיחה מוקלטת ומתומללת, והוא הסכים לכך (מומלץ לומר זאת גם בקול בתחילת ההקלטה).</label>
+  </div>
+  <div id="timer">00:00</div>
+  <div class="rec" id="status"></div>
+  <button id="start" disabled>התחלת הקלטה</button>
+  <div class="row"><button id="pause" class="sec" disabled>השהיה</button><button id="stop" class="red" disabled>סיום</button></div>
+  <p class="note">כדי שההקלטה לא תיפסק: השאר את האפליקציה פתוחה על המסך ואל תנעל את המכשיר. המסך נשאר דולק אוטומטית בזמן הקלטה (אם המכשיר תומך).</p>
+</div>
+
+<div class="card">
+  <h2>פגישות</h2>
+  <div id="list" class="note">אין עדיין פגישות.</div>
+</div>
+
+<div class="card" id="view" hidden>
+  <h2 id="vtitle"></h2>
+  <audio id="player" controls style="width:100%"></audio>
+  <textarea id="vtext" dir="auto" placeholder="הערות (אופציונלי)"></textarea>
+    <div class="row"><button class="sec" id="copy">העתקה</button><button class="sec" id="share">שיתוף</button></div>
+  <div class="row"><button class="sec" id="shareaudio">שיתוף / שמירת אודיו בקבצים</button><button class="sec" id="dltxt">שמירת הערות כקובץ</button></div>
+  <button class="sec" id="save">שמירת עריכות בתמלול</button>
+  <button class="red" id="del">מחיקת הפגישה (אודיו ותמלול)</button>
+  <p class="note" id="vstatus"></p>
+</div>
+
+</main>
+
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const SEG_MS = 10 * 60 * 1000; // new file every 10 minutes (keeps each upload under the 25 MB limit)
+let db, stream, rec, segTimer, tick, wake, startedAt, elapsed = 0, curId = null, parts = [], segIdx = 0, paused = false, openId = null;
+
+function openDb() { return new Promise((res, rej) => { const r = indexedDB.open('meetings', 1); r.onupgradeneeded = () => r.result.createObjectStore('m', { keyPath: 'id' }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
+const tx = (mode, fn) => new Promise((res, rej) => { const t = db.transaction('m', mode); const s = t.objectStore('m'); const q = fn(s); t.oncomplete = () => res(q && q.result); t.onerror = () => rej(t.error); });
+const put = m => tx('readwrite', s => s.put(m));
+const get = id => tx('readonly', s => s.get(id));
+const all = () => tx('readonly', s => s.getAll());
+const rm = id => tx('readwrite', s => s.delete(id));
+
+function fmt(ms) { const s = Math.floor(ms / 1000); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+function mime() { for (const t of ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm']) if (window.MediaRecorder && MediaRecorder.isTypeSupported(t)) return t; return ''; }
+function ext(t) { return t.includes('mp4') ? 'm4a' : 'webm'; }
+
+function updateStart() { $('start').disabled = !($('consent').checked && $('client').value.trim()) || !!rec; }
+$('consent').onchange = $('client').oninput = updateStart;
+
+async function startSegment() {
+  const type = mime();
+  rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+  const chunks = [];
+  rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+  rec.onstop = async () => {
+    const blob = new Blob(chunks, { type: rec.mimeType || type });
+    const m = await get(curId); m.segments.push(blob); m.mime = blob.type; await put(m);
+    if (rec._final) { await finish(); } else { await startSegment(); }
+  };
+  rec.start(5000);
+  segTimer = setTimeout(() => { if (rec && rec.state !== 'inactive') rec.stop(); }, SEG_MS);
+}
+
+$('start').onclick = async () => {
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true } });
+  } catch (e) { $('status').textContent = 'אין גישה למיקרופון. אפשר גישה בהגדרות Safari לאתר הזה. (' + e.name + ')'; return; }
+  curId = 'm' + Date.now();
+  await put({ id: curId, client: $('client').value.trim(), createdAt: Date.now(), consentConfirmed: true, segments: [], mime: '', transcript: '', durationMs: 0 });
+  try { if ('wakeLock' in navigator) wake = await navigator.wakeLock.request('screen'); } catch (e) {}
+  elapsed = 0; startedAt = Date.now(); paused = false;
+  tick = setInterval(() => { if (!paused) $('timer').textContent = fmt(elapsed + Date.now() - startedAt); }, 500);
+  await startSegment();
+  $('status').textContent = '● מקליט';
+  $('start').disabled = true; $('pause').disabled = false; $('stop').disabled = false;
+};
+$('pause').onclick = () => {
+  if (!rec) return;
+  if (!paused) { rec.pause(); paused = true; elapsed += Date.now() - startedAt; $('pause').textContent = 'המשך'; $('status').textContent = 'מושהה'; }
+  else { rec.resume(); paused = false; startedAt = Date.now(); $('pause').textContent = 'השהיה'; $('status').textContent = '● מקליט'; }
+};
+$('stop').onclick = () => { if (!rec) return; clearTimeout(segTimer); if (!paused) elapsed += Date.now() - startedAt; rec._final = true; if (rec.state !== 'inactive') rec.stop(); $('stop').disabled = true; $('pause').disabled = true; };
+async function finish() {
+  clearInterval(tick); stream.getTracks().forEach(t => t.stop()); try { wake && wake.release(); } catch (e) {}
+  const m = await get(curId); m.durationMs = elapsed; await put(m);
+  rec = null; $('status').textContent = 'ההקלטה נשמרה'; $('timer').textContent = '00:00'; $('pause').textContent = 'השהיה';
+  $('consent').checked = false; updateStart(); await render(); openMeeting(curId);
+}
+document.addEventListener('visibilitychange', async () => {
+  if (document.visibilityState === 'visible' && rec && !paused) { try { wake = await navigator.wakeLock.request('screen'); } catch (e) {} if (rec.state === 'inactive') $('status').textContent = 'ההקלטה הופרעה. לחץ סיום כדי לשמור את מה שהוקלט.'; }
+});
+
+async function render() {
+  const ms = (await all()).sort((a, b) => b.createdAt - a.createdAt);
+  $('list').innerHTML = ms.length ? '' : 'אין עדיין פגישות.';
+  for (const m of ms) {
+    const d = document.createElement('div'); d.className = 'm';
+    d.innerHTML = '<b></b><span class="note"></span>';
+    d.querySelector('b').textContent = m.client;
+    d.querySelector('span').textContent = new Date(m.createdAt).toLocaleString('he-IL') + ' · ' + fmt(m.durationMs) + (m.transcript ? ' · יש תמלול' : ' · אין תמלול');
+    d.onclick = () => openMeeting(m.id); $('list').appendChild(d);
+  }
+}
+async function openMeeting(id) {
+  openId = id; const m = await get(id); if (!m) return;
+  $('view').hidden = false; $('vtitle').textContent = m.client + ' · ' + new Date(m.createdAt).toLocaleDateString('he-IL');
+  $('vtext').value = m.transcript || ''; $('vstatus').textContent = '';
+  if (m.segments.length) $('player').src = URL.createObjectURL(m.segments[0]);
+  $('view').scrollIntoView({ behavior: 'smooth' });
+}
+$('save').onclick = async () => { const m = await get(openId); m.transcript = $('vtext').value; await put(m); $('vstatus').textContent = 'נשמר'; render(); };
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText($('vtext').value); $('vstatus').textContent = 'הועתק'; } catch (e) { $('vtext').select(); $('vstatus').textContent = 'סמן והעתק ידנית'; } };
+$('share').onclick = async () => { if (navigator.share) { try { await navigator.share({ title: $('vtitle').textContent, text: $('vtext').value }); } catch (e) {} } else $('vstatus').textContent = 'שיתוף לא נתמך כאן. השתמש בהעתקה.'; };
+$('shareaudio').onclick = async () => {
+  const m = await get(openId); if (!m || !m.segments.length) return;
+  const files = m.segments.map((b, i) => new File([b], m.client + '-' + new Date(m.createdAt).toISOString().slice(0, 10) + (m.segments.length > 1 ? '-חלק' + (i + 1) : '') + '.' + ext(b.type), { type: b.type }));
+  try { if (navigator.canShare && navigator.canShare({ files })) { await navigator.share({ files, title: m.client }); return; } } catch (e) { if (e.name === 'AbortError') return; }
+  files.forEach(f => { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); });
+};
+$('dltxt').onclick = async () => {
+  const m = await get(openId); const f = new File([$('vtext').value], m.client + '-' + new Date(m.createdAt).toISOString().slice(0, 10) + '.txt', { type: 'text/plain' });
+  try { if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f] }); return; } } catch (e) { if (e.name === 'AbortError') return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove();
+};
+$('del').onclick = async () => { if (!confirm('למחוק את הפגישה, האודיו והתמלול? אי אפשר לשחזר.')) return; await rm(openId); $('view').hidden = true; render(); };
+
+
+openDb().then(d => { db = d; render(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+})();
+</script>
+</body>
+</html>
